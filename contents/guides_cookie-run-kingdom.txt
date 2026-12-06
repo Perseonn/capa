@@ -335,6 +335,7 @@ A lot of your damage is from your Landmarks, Labs, Bonds, Costume Set, Statue of
 * [[i|crk asagi]] Rambutan and [[i|crk squirrel]] Squirrel: 55%+ Cooldown
 * [[i|crk mint-choco]][[i|crk mc-mint-choco]] Choco Mint +1: 55%+ Cooldown, 12%+ Attack Speed.
  * He only needs +1. More is fine, but not needed.
+* [[i|crk scroll]] Scroll, [[i|crk whistle]] Whistle, [[i|crk robes]] Blue Robe
 
 ++ Living Abyss
 * [[i|crk legolas]][[i|crk mc-legolas]] Wind Archer +20: 80%+ Attack, 25%+ Attack Speed, 55% Wind DMG for 
@@ -342,12 +343,14 @@ A lot of your damage is from your Landmarks, Labs, Bonds, Costume Set, Statue of
  * Puff's HP must be 1.2x of Wind Archer, if Wind Archer has 1M HP, Puff must have 1.2M+ HP.
 * [[i|crk mcgonagall]][[i|crk mc-mcgonagall]] Blueberry Pie +10: 32% Attack Speed, 65% Attack, 30% Critical, 55% Elec DMG
 * [[i|crk squirrel]]Squirrel and [[i|crk bunny]]Bunny: 55% Cooldown
+* [[i|crk scroll]] Scroll, [[i|crk red-whistle]] Red Whistle, [[i|crk robes]] Blue Robe
 
 ++ Machine God of Eternal Void
 * [[i|crk sea-fairy]][[i|crk mc-sea-fairy]] Sea Fairy +20 35% Cooldown, 55% Water DMG
 * [[i|crk donkan]] Menthol: 12% Cooldown, 80% Attack, 55% Water DMG
 * [[i|crk frill-kurage]][[i|crk mc-frill-kurage]] Frilled Jellyfish +20 and [[i|crk koi-suru-otome]] Seltzer: 35% Cooldown, 80%+ Attack
 * [[i|crk squirrel]] Squirrel: 35% Cooldown
+* [[i|crk scroll]] Scroll, [[i|crk watch]] Watch, [[i|crk red-whistle]] Red Whistle
 
 ++ Red Velvet Dragon
 [[include comp:alert-info
@@ -359,6 +362,7 @@ A lot of your damage is from your Landmarks, Labs, Bonds, Costume Set, Statue of
 * [[i|crk kuso-piero]] Shadow Milk: 50% Critical, 40%+ Attack, 35% Cooldown, 0% Damage Resist
 * [[i|crk candy-apple]] Candy Apple: 50%+ Damage Resist, 45% Attack Speed, 8% Cooldown.
  * Raise the Damage Resist if she's dying.
+* [[i|crk scroll]] Scroll, [[i|crk watch]] Watch, [[i|crk red-whistle]] Red Whistle
 
 + Where Do I Get This Specific Item?
 Items are listed alphabetically. Their acquisition methods are ordered by primary source first. The primary source is the method that requires the least entry cost, investment, and/or competition with other resource demands. Event Shops are excluded.
