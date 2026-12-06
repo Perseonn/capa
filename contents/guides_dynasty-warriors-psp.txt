@@ -146,7 +146,7 @@ The elemental attacks are similar to how they are in the main games where Lv 1-9
 || Poison Atk || Charge attacks will lower enemies defense for a very brief period. ||
 || Poison Atk+ || Charge attacks will lower enemies defense for a brief period. ||
 ++ Skill
-These are effects that are activated manually, this is done by pressing [[span class="controller"]]**@@*@@**[[/span]] and [[span class="controller"]]**@**[[/span]] on the d-pad to cycle between your officers and press [[span class="controller"]]**^**[[/span]] to activate their skill.
+These are effects that are activated manually, this is done by pressing [[span class="controller"]]** * **[[/span]] and [[span class="controller"]]**@**[[/span]] on the d-pad to cycle between your officers and press [[span class="controller"]]**^**[[/span]] to activate their skill.
 ||~ Name ||~ Effect ||
 || Recovery || Restore 20 Life to all allies in the area. ||
 || Recovery + || Restore 50 Life to all allies in the area. ||

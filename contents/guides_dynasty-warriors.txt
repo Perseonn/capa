@@ -12,7 +12,7 @@ The Dynasty Warriors series originally started as a fighting game which the rest
 || [[span class="controller"]]D[[/span]] || Defends against [[span class="controller"]]B[[/span]] swipes. ||
 || [[span class="controller"]]C+D[[/span]] || Side step. ||
 || [[span class="controller"]]A+B[[/span]] || Will do a throw from the front only. ||
-|| [[span class="controller"]]**&**[[/span]]/[[span class="controller"]]**@@*@@**[[/span]]/[[span class="controller"]]**(**[[/span]][[span class="controller "]]+A[[/span]]/[[span class="controller "]]B[[/span]] || A lunging attack that can also be used to pursuit a downed enemy. ||
+|| [[span class="controller"]]**&**[[/span]]/[[span class="controller"]]** * **[[/span]]/[[span class="controller"]]**(**[[/span]][[span class="controller "]]+A[[/span]]/[[span class="controller "]]B[[/span]] || A lunging attack that can also be used to pursuit a downed enemy. ||
 || [[span class="controller qcf"]]+A+C[[/span]] or [[span class="controller qcf"]]+B+D[[/span]] || On the bottom of the screen a bar will fill up, when it is full you are able to perform your characters musou attack. If your health is Red and the bar is full it will be a longer combo. ||
 
 + Base Characters
@@ -22,11 +22,11 @@ These characters have an ending which you get by going through the 1P Battle mod
 || [[span class="controller"]]ABBA[[/span]] || High inward swing followed by a high thrust followed a mid thrust ending with an overhead chop. || ||
 || [[span class="controller"]]BBA[[/span]] || High thrust followed a mid thrust ending with an overhead chop. || ||
 || [[span class="controller"]]BB, **@**+AAB[[/span]] || High thrust followed a mid thrust followed by low spinning swing followed a downward swing ending with a pushing thrust. || ||
-|| [[span class="controller"]]**@@^^@@**+AA[[/span]] || Inward mid swing followed by an outward pushing mid swing. || ||
-|| [[span class="controller"]]**@@^^@@**+ABB[[/span]] || Inward mid swing followed by a poke with the butt end of the Spear ending with a mid pushing thrust. || ||
-|| [[span class="controller"]]**@@^^@@**+AB,[[/span]][[span class="controller qcf"]]+B[[/span]] || Inward mid swing followed by a poke with the butt end of the Spear ending with a three quick mid thrusts. || ||
-|| [[span class="controller"]]**@@^^@@**+BB[[/span]] || Mid poke with the butt end of the Spear ending with a mid pushing thrust. || ||
-|| [[span class="controller"]]**@@^^@@**+B,[[/span]][[span class="controller qcf"]]+B[[/span]] || Mid poke with the butt end of the Spear ending with a three quick mid thrusts. || ||
+|| [[span class="controller"]]**^^**+AA[[/span]] || Inward mid swing followed by an outward pushing mid swing. || ||
+|| [[span class="controller"]]**^^**+ABB[[/span]] || Inward mid swing followed by a poke with the butt end of the Spear ending with a mid pushing thrust. || ||
+|| [[span class="controller"]]**^^**+AB,[[/span]][[span class="controller qcf"]]+B[[/span]] || Inward mid swing followed by a poke with the butt end of the Spear ending with a three quick mid thrusts. || ||
+|| [[span class="controller"]]**^^**+BB[[/span]] || Mid poke with the butt end of the Spear ending with a mid pushing thrust. || ||
+|| [[span class="controller"]]**^^**+B,[[/span]][[span class="controller qcf"]]+B[[/span]] || Mid poke with the butt end of the Spear ending with a three quick mid thrusts. || ||
 || While Standing [[span class="controller"]]A[[/span]] || Lifting upward swing. ||  ||
 || While Standing [[span class="controller"]]BA[[/span]] || Mid thrust followed by a pushing overhead chop. || Used for his Normal 2 and Charge 3 in Dynasty Warriors 2 & 3. ||
 || [[span class="controller"]]**@**+BA[[/span]] || Low thrust followed a lifting upward swing with the butt of the Spear. || ||
@@ -60,8 +60,8 @@ High Held Stance (Command: [[span class="controller"]]4+A[[/span]])
 ||~ Command ||~ Description ||~ Use in later games||
 || [[span class="controller"]]AAA[[/span]] || Bonk with the butt of the spear followed by a chop with the spearhead ending with a low tripping swing. || ||
 || [[span class="controller"]]AAB[[/span]] || Bonk with the butt of the spear followed by a chop with the spearhead ending with a pushing thrust with the butt of the spear. || ||
-|| [[span class="controller"]]**@@^^@@**+AAAA, B[[/span]] || High swing followed by a low and two high swings leading to a stance, then do a pushing thrust forward. || ||
-|| [[span class="controller"]]**@@^^@@**+B[[/span]] || Shoulder thrust. || Used as his Dash attack in Dynasty Warriors 2 through 5. ||
+|| [[span class="controller"]]**^^**+AAAA, B[[/span]] || High swing followed by a low and two high swings leading to a stance, then do a pushing thrust forward. || ||
+|| [[span class="controller"]]**^^**+B[[/span]] || Shoulder thrust. || Used as his Dash attack in Dynasty Warriors 2 through 5. ||
 || While Standing [[span class="controller"]]AAB[[/span]] || Lifting swing with the butt of the spear followed by a quick chop downward ending with a pushing thrust. || ||
 || While Standing [[span class="controller"]]B[[/span]] || Mid thrust. || ||
 || [[span class="controller qcf"]]+A[[/span]] || Downward pushing swing with the butt of the spear. ||  ||
@@ -76,18 +76,18 @@ High Held Stance (Command: [[span class="controller"]]4+A[[/span]])
 || [[span class="controller"]]AB[[/span]] || Inward swing followed by a stab. || ||
 || [[span class="controller"]]AAAA[[/span]] || Two inward and outward swings. || ||
 || [[span class="controller"]]BAA[[/span]] || Stab followed by lifting upward swings. || ||
-|| [[span class="controller"]]**@@^^@@**+A[[/span]] || Quick pushing chop forward. || ||
-|| [[span class="controller"]]**@@^^@@**+BA[[/span]] || Weapon handle hit followed by a quick pushing chop forward. || ||
-|| [[span class="controller"]]**@@^^@@**+BBA[[/span]]|| Weapon handle hit followed by a low stab and lifting outward swing. || ||
+|| [[span class="controller"]]**^^**+A[[/span]] || Quick pushing chop forward. || ||
+|| [[span class="controller"]]**^^**+BA[[/span]] || Weapon handle hit followed by a quick pushing chop forward. || ||
+|| [[span class="controller"]]**^^**+BBA[[/span]]|| Weapon handle hit followed by a low stab and lifting outward swing. || ||
 || [[span class="controller"]]6+AA[[/span]] || Two inward swings. || ||
 || While Standing [[span class="controller"]]AA[[/span]] || Two lifting upward swings. || ||
 || While Standing [[span class="controller"]]B[[/span]] || Mid stab. || ||
 || [[span class="controller"]]**!**A[[/span]] || Spinning tripping swing. || ||
 || [[span class="controller"]]1+BA[[/span]] || Delayed low stab followed by a lifting outward swing. || ||
-|| [[span class="controller qcf"]]+B, A+B, **@@*@@**+A[[/span]]|| Deep stab followed by tossing the enemy up and chasing to spike them down. || The spike down is similar to his Charge 5-2 used in Dynasty Warriors 3 & 4. ||
+|| [[span class="controller qcf"]]+B, A+B, ** * **+A[[/span]]|| Deep stab followed by tossing the enemy up and chasing to spike them down. || The spike down is similar to his Charge 5-2 used in Dynasty Warriors 3 & 4. ||
 || [[span class="controller qcf"]]+AAA[[/span]] || Three rising swings. || Somewhat similar to his Charge 3 in Dynasty Warriors 4 & 5. ||
 || [[span class="controller qcb"]]+A[[/span]] || Step back then fiercely swing in front. || ||
-|| [[span class="controller qcf"]]+B+D, A+B, **@@*@@**+A[[/span]] || True Musou extension after deep stab, tosses the enemy up and chases to spike them down. || ||
+|| [[span class="controller qcf"]]+B+D, A+B, ** * **+A[[/span]] || True Musou extension after deep stab, tosses the enemy up and chases to spike them down. || ||
 
 ++ Dian Wei
 ||~ Command ||~ Description ||~ Use in later games||
@@ -119,12 +119,12 @@ High Held Stance (Command: [[span class="controller"]]4+A[[/span]])
 || While Standing [[span class="controller"]]A[[/span]] || Lifting upward swing. || ||
 || While Standing [[span class="controller"]]BB[[/span]] || Mid thrust followed by a low thrust. || ||
 || [[span class="controller"]]2+AB[[/span]] || Low inward swing followed by a low thrust. || ||
-|| [[span class="controller qcf"]]+A, **@@*@@**+A[[/span]] || Hopping downward swing followed by an upward thrust. || ||
+|| [[span class="controller qcf"]]+A, ** * **+A[[/span]] || Hopping downward swing followed by an upward thrust. || ||
 || [[span class="controller qcb"]]+A[[/span]] || Pushing baseball swing. || Used for his Charge 4 in Dynasty Warriors 2 through 5. ||
 || [[span class="controller hcf"]]+AAA[[/span]] || Three high spinning inward swings. || ||
 || [[span class="controller hcf"]]+A, **@**+AAA[[/span]] || High spinning inward swing followed by three spinning mid swings. || ||
 || [[span class="controller hcf"]]+A, 2+AA[[/span]] || High spinning inward swing followed by a spinning mid swing ending with a low sweeping swing collapsing afterward. || Used for his Musou Attack in Dynasty Warriors 2 through 5. ||
-|| [[span class="controller"]]**@@^^@@**+A, A+B[[/span]]  [[span class="controller qcb"]]+A[[/span]] || Shove Club handle forward stunning enemy followed by a bear hug ending with a baseball swing. || ||
+|| [[span class="controller"]]**^^**+A, A+B[[/span]]  [[span class="controller qcb"]]+A[[/span]] || Shove Club handle forward stunning enemy followed by a bear hug ending with a baseball swing. || ||
 
 ++ Zhou Yu
 ||~ Command ||~ Description ||~ Use in later games||
@@ -153,9 +153,9 @@ Sword Stance (Command: [[span class="controller"]]4+A[[/span]])
 ++ Lu Xun
 ||~ Command ||~ Description ||~ Use in later games||
 || [[span class="controller"]]AA[[/span]] || Inward swing followed by another inward swing and downward swing after. || ||
-|| [[span class="controller"]]**@@^^@@**+ABA[[/span]] || Inward swing followed by a stab ending with a double inward pushing swing. || ||
-|| [[span class="controller"]]**@@^^@@**+AB, **@**+A[[/span]] || Inward swing followed by a stab ending with a double inward tripping low swing. || ||
-|| [[span class="controller"]]**@@^^@@**+B[[/span]] || Slow mid stab. || ||
+|| [[span class="controller"]]**^^**+ABA[[/span]] || Inward swing followed by a stab ending with a double inward pushing swing. || ||
+|| [[span class="controller"]]**^^**+AB, **@**+A[[/span]] || Inward swing followed by a stab ending with a double inward tripping low swing. || ||
+|| [[span class="controller"]]**^^**+B[[/span]] || Slow mid stab. || ||
 || [[span class="controller"]]**$**A[[/span]] || Lifting back flip swing. || ||
 || While Standing[[span class="controller"]]A[[/span]] || Outward mid swing. || ||
 || While Standing[[span class="controller"]]B[[/span]] || Mid stab. || ||
@@ -171,8 +171,8 @@ Sword Stance (Command: [[span class="controller"]]4+A[[/span]])
 ||~ Command ||~ Description ||~ Use in later games||
 || [[span class="controller"]]AAA[[/span]] || Outward swing followed by an inward swing ending with a lifting upward swing. || ||
 || [[span class="controller"]]**$**+B[[/span]] || Delayed pushing mid thrust. || ||
-|| [[span class="controller"]]**@@^^@@**+BA[[/span]] || Shove both Rods in front then spread to push enemy away. || ||
-|| [[span class="controller"]]**@@^^@@**+B, **$**+A,[[/span]] [[span class="controller qcf"]]+B[[/span]] || Shove both Rods in front then opens enemies guard ending with a pushing double thrust. || Used for his Musou Attack finisher in Dynasty Warriors 2 through 5. ||
+|| [[span class="controller"]]**^^**+BA[[/span]] || Shove both Rods in front then spread to push enemy away. || ||
+|| [[span class="controller"]]**^^**+B, **$**+A,[[/span]] [[span class="controller qcf"]]+B[[/span]] || Shove both Rods in front then opens enemies guard ending with a pushing double thrust. || Used for his Musou Attack finisher in Dynasty Warriors 2 through 5. ||
 || While Standing [[span class="controller"]]A[[/span]] || Lifting upward swing. || ||
 || While Standing [[span class="controller"]]B[[/span]] || Elbow to the gut. || ||
 || [[span class="controller"]]2+AB[[/span]] || Low outward swing followed by a pushing mid thrust. || ||
@@ -195,8 +195,8 @@ Sword Stance (Command: [[span class="controller"]]4+A[[/span]])
 || [[span class="controller"]]B, **$**+AA[[/span]] || High thrust followed by an upward swing ending with a lifting kick.  || ||
 || [[span class="controller"]]**^**+BA[[/span]] || Elbow followed by a pushing inward swing. || ||
 || [[span class="controller"]]**^**+B, **@**+A[[/span]] || Elbow followed by a low inward swing. || ||
-|| [[span class="controller"]]**@@^^@@**+A[[/span]] || Cartwheel. || Somewhat used as her dash attack in Dynasty Warriors 2 through 5. ||
-|| [[span class="controller"]]**@@^^@@**+BA[[/span]] || Lifting upward swing followed by a quick chop. || ||
+|| [[span class="controller"]]**^^**+A[[/span]] || Cartwheel. || Somewhat used as her dash attack in Dynasty Warriors 2 through 5. ||
+|| [[span class="controller"]]**^^**+BA[[/span]] || Lifting upward swing followed by a quick chop. || ||
 || While Standing [[span class="controller"]]AA[[/span]] || Backhanded swing followed by an upward swing. || ||
 || While Standing [[span class="controller"]]BA[[/span]] || Ducking mid thrust followed by an outward tripping swing with both clubs.  || ||
 || [[span class="controller qcf"]]+BA[[/span]] || High poke followed by a high kick. || ||
@@ -251,7 +251,7 @@ Unlock requirement: Clear 1P Battle with Xiahou Dun, Dian Wei & Xu Zhu.
 || [[span class="controller"]]**^**+AB[[/span]] || Outward swing followed by a mid stab. || ||
 || [[span class="controller"]]**^**+AB, **@**+AA[[/span]] || Outward swing followed by a mid stab followed by two low tripping swings. || ||
 || [[span class="controller"]]**^**+AA, **@**+A[[/span]] || Outward swing followed by an inward swing ending with a low tripping swing. || ||
-|| [[span class="controller"]]**@@^^@@**+B[[/span]] || Crumpling mid stab. || ||
+|| [[span class="controller"]]**^^**+B[[/span]] || Crumpling mid stab. || ||
 || While Standing [[span class="controller"]]AA[[/span]] || Lifting upward swing followed by a quick crumpling mid downward stab. || ||
 || While Standing [[span class="controller"]]BBA[[/span]] || Mid stab followed by an elbow to the gut ending with a pushing downward swing. || ||
 || While Standing [[span class="controller"]]BB, **$**+A[[/span]] || Mid stab followed by an elbow to the gut ending with a disabling chop throw. || ||
@@ -273,7 +273,7 @@ Unlock requirement: Clear 1P Battle with Zhou Yu, Lu Xun, Taishi Ci, Diao Chan, 
 || [[span class="controller"]]AABB[[/span]] || Inward swing with the butt of the halberd followed by an outward swing followed by a mid stab ending with a back turned pushing stab. || Last hit is used as his Charge 4 in Dynasty Warriors 2. ||
 || [[span class="controller"]]BA[[/span]] || Poke with the butt of the halberd followed by a downward pushing chop. || ||
 || [[span class="controller"]]**$**+B[[/span]] || Quick blocking stance followed by a pushing mid stab. || ||
-|| [[span class="controller"]]**@@^^@@**+A[[/span]] || Lifting upward swing. || Used as his Charge 2 in Dynasty Warriors 2. ||
+|| [[span class="controller"]]**^^**+A[[/span]] || Lifting upward swing. || Used as his Charge 2 in Dynasty Warriors 2. ||
 || While Standing [[span class="controller"]]AA[[/span]] || Lifting upward swing with the butt of the halberd followed by an lifting upward swing. || The first hit is similar to his Charge 2 used in Dynasty Warriors 3 through 5. ||
 || While Standing [[span class="controller"]]BB[[/span]] || Mid stab followed by a pushing poke with the butt of the halberd. || ||
 || [[span class="controller qcf"]]+B, 4+A+B[[/span]] || Impaling stab, lift the enemy up and slam them behind you. || ||
@@ -288,7 +288,7 @@ These are characters that you have to enter a code to unlock, these characters d
 On the title screen press [[span class="controller"]]**$$*@**BA[][[/span]] you will hear a chime to telling you that the code was entered correctly. To play as her press [[span class="controller"]][[[/span]] or [[span class="controller"]]][[/span]] and hover over Zhou Yu.
 
 ++ Nobunaga
-After clearing 1P Battle with Lu Bu on the title screen press [[span class="controller"]]A**@@*@@**B**@**C[[/span]] you will hear a chime to telling you that the code was entered correctly. To play as him press [[span class="controller"]][[[/span]] or [[span class="controller"]]][[/span]] and hover over Lu Bu.
+After clearing 1P Battle with Lu Bu on the title screen press [[span class="controller"]]A** * **B**@**C[[/span]] you will hear a chime to telling you that the code was entered correctly. To play as him press [[span class="controller"]][[[/span]] or [[span class="controller"]]][[/span]] and hover over Lu Bu.
 
 ++ Toukichi
-After clearing 1P Battle with Nobunaga on the title screen press [[span class="controller"]]**@****@****^****@@*@@**DB]}[[/span]] you will hear a chime to telling you that the code was entered correctly. To play as him press [[span class="controller"]][[[/span]] or [[span class="controller"]]][[/span]] and hover over Cao Cao.
+After clearing 1P Battle with Nobunaga on the title screen press [[span class="controller"]]**@****@****^**** * **DB]}[[/span]] you will hear a chime to telling you that the code was entered correctly. To play as him press [[span class="controller"]][[[/span]] or [[span class="controller"]]][[/span]] and hover over Cao Cao.
