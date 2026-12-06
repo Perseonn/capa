@@ -263,14 +263,14 @@ You can get stronger by maximizing these things:
 * Stat-based landmarks needs to be maxed as soon as possible.
  * Dreaming Lion Statue (Atk) from Sculpture Park.
  * Dark Lord Castle (Damage Resist) from Crimson Badlands.
- * Eerie Haunted House (Crit%) from Withces & Ghosts.
+ * Eerie Haunted House (Crit%) from Witches & Ghosts.
  * Everwinter Snow Globe (Def) from Kingdom of Snow & Ice.
  * Chocolate Altar of the Fallen (Crit DMG) from Kingdom of the Unwavering.
  * Morning Dew Garden (HP) from Flower Garden.
  * Ominous Cake Tower (HP) from St. Pastry Order.
  * (Optional) Eternal Hero Memorial (HP for Ancients) from Might of the Ancients.
 * Supporting landmarks that helps Stamina Jelly regenerations will help you in the long run with progress, EXP, Soulstones, and Soulcores.
- * Tick Tock Clock Tower (Production Speed) from Crispy Cookie Town.
+ * Tick-Tock Clock Tower (Production Speed) from Crispy Cookie Town.
  * Grand Dessert Tower (Stamina Jellies) from Garden of Delights.
  * Skull Island Resort (Stamina Jellies) from Tropical Island.
  * Ferris Wheel (Random Soulstones) from Bustling Amusement Park.
@@ -341,7 +341,7 @@ A lot of your damage is from your Landmarks, Labs, Bonds, Costume Set, Statue of
 * [[i|crk legolas]][[i|crk mc-legolas]] Wind Archer +20: 80%+ Attack, 25%+ Attack Speed, 55% Wind DMG for 
 * [[i|crk cream-puff]][[i|crk mc-cream-puff]] Cream Puff +10: 140% HP+, 12%+ Cooldown.
  * Puff's HP must be 1.2x of Wind Archer, if Wind Archer has 1M HP, Puff must have 1.2M+ HP.
-* [[i|crk mcgonagall]][[i|crk mc-mcgonagall]] Blueberry Pie +10: 32% Attack Speed, 65% Attack, 30% Critical, 55% Elec DMG
+* [[i|crk mcgonagall]][[i|crk mc-mcgonagall]] Blueberry Pie +10: 32% Attack Speed, 65% Attack, 30% Critical, 55% Electric DMG
 * [[i|crk squirrel]]Squirrel and [[i|crk bunny]]Bunny: 55% Cooldown
 * [[i|crk scroll]] Scroll, [[i|crk red-whistle]] Red Whistle, [[i|crk robes]] Blue Robe
 
@@ -402,7 +402,7 @@ Items are listed alphabetically. Their acquisition methods are ordered by primar
 || 2024/03/23 || Streamlined Avatar of Destiny Battle || 
 || 2024/02/27 || Removed Macaron and Rockstar from Avatar of Destiny battle. Collapsed Abyss guide due to inefficiency.|| 
 || 2024/02/25 || Separated Avatar of Destiny battle to Auto and Manual. || 
-|| 2024/02/23 || Shuffled piority of damagers due to Creme being mileagable. || 
+|| 2024/02/23 || Shuffled priority of damagers due to Creme being mileage-able. || 
 || 2024/02/17 || Shifter Blackberry use to the lineup of Avatar of Destiny. || 
 || 2024/01/28 || Added Rebel to the lineup of Avatar of Destiny. || 
 || 2024/01/21 || Updated with anchors and revisions considering the addition of Beascuits. || 
