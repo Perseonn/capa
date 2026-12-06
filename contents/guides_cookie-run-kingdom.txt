@@ -393,7 +393,7 @@ Items are listed alphabetically. Their acquisition methods are ordered by primar
 || [[i|crk treasure-tix]] Treasure Tickets || [[span class="cell-item strong"]]Mileage Shop[[/span]] ||
 
 
-++ Changelog
++ Changelog
 [[div class="alert alert-info table-margin-0"]]
 || 2026/12/06 || Added Guild Battle Teams. ||
 || 2026/11/16 || Revival. Updated the guide to have a tip-like structure.||
