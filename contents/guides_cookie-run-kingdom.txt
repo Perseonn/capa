@@ -1,6 +1,6 @@
 @title: Cookie Run Kingdom
 @author: Perseonn Balthasaar
-@updated: 2026-11-16
+@updated: 2026-12-06
 
 This guide is intended as a tips list for people who are overwhelmed by the game, as both a newbie and a returnee. If you are confused on what to do with the game, read on! Note that long-term progression and resource efficiency will be prioritized here over immediately maximizing your combat power. Several things will get repeated as each section was written as a stand alone.
 
@@ -79,10 +79,11 @@ Check the quest menu on the bottom of the Kingdom screen.
 * Nether Exploration has Healing -65%, so it's a good idea to use standard template comp that consist of: 1 cookie that can tank / take damage, 2 cookies that can do damage, and 2 cookies that heals.
 * Elemental Tanks are rare, so feel free to use Charge Cookies to replace them, such as [[i|crk pyam]][[i|crk mc-pyam]] Purple Yam for Grass team.
 * Healing and Support cookies doesn't need to match element. It's good if they can Elemental Enchant like [[i|crk bartender]][[i|crk mc-bartender]] Sparkling, but not a requirement.
-* If you see [[i|crk mcgonagall]][[i|crk mc-mcgonagall]] Blue Berry Pie on the roster list, be prepared to get stumped with the electric team on your 1st run.
+* If you see [[i|crk mcgonagall]][[i|crk mc-mcgonagall]] Blue Berry Pie on the roster list, be prepared to get stumped with the electric team without extra slots.
+ * [[i|crk mcgonagall]][[i|crk mc-mcgonagall]] Blue Berry Pie will almost always need [[i|crk frill-kurage]][[i|crk mc-frill-kurage]] Frilled Jellyfish to work, but these pair will not work on tougher bosses.
 * Most important thing is: do your best.
  * Get as much boss nodes as you can on Floor 1-5.
- * The Hard modem particularly Floor 6+ is aimed for established players on an established guilds.
+ * The Hard mode, particularly Floor 6+ is aimed for established players on an established guilds.
  * If you feel your 1st run isn't good, think twice before redoing it, as a run can take 40 minutes!
 
 
@@ -103,13 +104,13 @@ The amount of resource and time commitment you need to build a guild from scratc
 * This comp is a template for all high difficulty content, such as Hard Mode and Nether Exploration.
 
 ++ For Exploration Story Mode
-* Most Story Content, at least to Crispia 18, can be cleared with 3 cookies: [[i|crk cine]] Cine (Fettuccine), [[i|crk creme-brulee]] Creme Brulee, and [[i|crk lantern-girl]] Star Coral.
- * If you have an unopened Legendary Box, get [[i|crk legolas]] Wind Archer instead of [[i|crk creme-brulee]] Creme Brulee.
+* Most Story Content, at least to Crispia 18, can be cleared with 3 cookies: [[i|crk cine]] Cine (Fettuccine), [[i|crk piano-boy]] Creme Brulee, and [[i|crk lantern-girl]] Star Coral.
+ * If you have an unopened Legendary Box, get [[i|crk legolas]] Wind Archer instead of [[i|crk piano-boy]] Creme Brulee.
  * The other 2 cookies are flexible.
  * Raise only 5 cookies to max level
  * Use your Story mode team for Arena, and just do your best spending the tickets.
 * Treasures are important; use [[i|crk trsr scroll]] Scroll, [[i|crk trsr watch]] Watch, [[i|crk trsr whistle]] Whistle.
- * If you have [[i|crk creme-brulee]] Creme Brulee in party, use [[i|crk trsr robes]] Robe instead
+ * If you have [[i|crk piano-boy]] Creme Brulee in party, use [[i|crk trsr robes]] Robe instead
  * Use [[i|crk trsr rare-scroll]] Rare Scroll, and [[i|crk trsr common-watch]] Common Watch if these treasure's levels are higher.
 
 [[image crk-mileage-point.webp | Use your Mileage points to get the Epic cookies you don't have.]]
@@ -325,6 +326,40 @@ In order of priority:
 * For Arena insight, there's [[link https://www.youtube.com/@dreaktcrk | Dreakt's channel on YouTube🔗]]
 * Each of this channel, especially Dreakt, has high guild relics and established accounts, so there's a chance that what works for them, will not work for you, namely ones that require DPS race.
 
++ Can I At Least Get the Guild Battle Teams?
+A lot of your damage is from your Landmarks, Labs, Bonds, Costume Set, Statue of Radiance, and Magic Candy Level.
+
+++ Avatar of Destiny
+* [[i|crk piano-boy]] Piano Boy: 70% Attack Speed, 70% Attack, 9% Cooldown
+* [[i|crk pudding]] Pudding ala Mode: 70% Attack Speed, 20% Amplify Buff
+* [[i|crk asagi]] Rambutan and [[i|crk squirrel]] Squirrel: 55%+ Cooldown
+* [[i|crk mint-choco]][[i|crk mc-mint-choco]] Choco Mint +1: 55%+ Cooldown, 12%+ Attack Speed.
+ * He only needs +1. More is fine, but not needed.
+
+++ Living Abyss
+* [[i|crk legolas]][[i|crk mc-legolas]] Wind Archer +20: 80%+ Attack, 25%+ Attack Speed, 55% Wind DMG for 
+* [[i|crk cream-puff]][[i|crk mc-cream-puff]] Cream Puff +10: 140% HP+, 12%+ Cooldown.
+ * Puff's HP must be 1.2x of Wind Archer, if Wind Archer has 1M HP, Puff must have 1.2M+ HP.
+* [[i|crk mcgonagall]][[i|crk mc-mcgonagall]] Blueberry Pie +10: 32% Attack Speed, 65% Attack, 30% Critical, 55% Elec DMG
+* [[i|crk squirrel]]Squirrel and [[i|crk bunny]]Bunny: 55% Cooldown
+
+++ Machine God of Eternal Void
+* [[i|crk sea-fairy]][[i|crk mc-sea-fairy]] Sea Fairy +20 35% Cooldown, 55% Water DMG
+* [[i|crk donkan]] Menthol: 12% Cooldown, 80% Attack, 55% Water DMG
+* [[i|crk frill-kurage]][[i|crk mc-frill-kurage]] Frilled Jellyfish +20 and [[i|crk koi-suru-otome]] Seltzer: 35% Cooldown, 80%+ Attack
+* [[i|crk squirrel]] Squirrel: 35% Cooldown
+
+++ Red Velvet Dragon
+[[include comp:alert-info
+|text=The RVD is currently not in rotation.
+]]
+* [[i|crk snape]] Prune Juice: 50% Critical, 40%+ Attack, 30% Cooldown, 20% Poison DMG
+* [[i|crk black-sapphire]] Black Sapphire: 60% Critical, 50%+ Attack, 8.5% Cooldown, 55% Poison DMG
+* [[i|crk pom-pom]] Pom-pom Dough: 60% Critical, 40% Attack, 9% Cooldown, 55% Poison DMG
+* [[i|crk kuso-piero]] Shadow Milk: 50% Critical, 40%+ Attack, 35% Cooldown, 0% Damage Resist
+* [[i|crk candy-apple]] Candy Apple: 50%+ Damage Resist, 45% Attack Speed, 8% Cooldown.
+ * Raise the Damage Resist if she's dying.
+
 + Where Do I Get This Specific Item?
 Items are listed alphabetically. Their acquisition methods are ordered by primary source first. The primary source is the method that requires the least entry cost, investment, and/or competition with other resource demands. Event Shops are excluded.
 
@@ -356,6 +391,7 @@ Items are listed alphabetically. Their acquisition methods are ordered by primar
 
 ++ Changelog
 [[div class="alert alert-info table-margin-0"]]
+|| 2026/12/06 || Added Guild Battle Teams. ||
 || 2026/11/16 || Revival. Updated the guide to have a tip-like structure.||
 || 2025/03/15 || Made the guide to be much more general and added obsolete warning.|| 
 || 2024/05/06 || General update on Cookie List and removal of alternatives on Red Velvet Dragon.|| 
