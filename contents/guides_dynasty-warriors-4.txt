@@ -1220,14 +1220,14 @@ This is one to do when you have Lv. 10 or 11 weapons with Mixjoy so you can rack
 +++ Campaign for Cheng Du Liu Zhang's Surrender
 * You must capture Li Yan.
 * Do not approach Liu Xun until all the other generals are dealt with, sub offices included. Liu Zhang should consider surrendering now.
-* Defeat Liu Xun and when the enemy reinforcements arrive do not defeat Ma Chao/Pang De until all the other generals are defeated first.
- * If the gate opens and Liu Zhang is on the field before any of this he will not surrender, this will happen if Guan Ping gets defeated by Ma Chao/Pang De.
+* Defeat Liu Xun and when the enemy reinforcements arrive do not defeat Ma Chao/Pang De until all the other generals are defeated first then defeat them last.
+If the gate opens and Liu Zhang is on the field before all of this he will not surrender, this will happen if Guan Ping gets defeated by Ma Chao/Pang De following this guide.
 
 +++ Lu Bu's Revolt Checklist
 Fan Chou, Guo Si, Li Jue, Xu Rong, Hu Zhen, Wang Fang, Li Meng, Dong Min, Li Ru, Zhao Cen, Niou Fu, Hua Xiong
 
 + Duel Bug
-In the US version of Dynasty Warriors 4 if you accept a duel from enemy officers and have the Tiger Amulet on it will get disabled for the duel, after winning however it will stay disabled rather than be reenabled lowering your attack power after the skirmish. This was fixed in Xtreme Legends.
+In the US version of Dynasty Warriors 4 if you accept a duel from an enemy officer and have the Tiger Amulet on it will get disabled for the duel, after winning however it will stay disabled rather than be reenabled lowering your attack power after the duel. This was fixed in Xtreme Legends.
 
 + Easing the AI
 Finding weapon hard to get due to the AI being too aggressive (which they can be specially for those using mixjoy)? Here's a way to make them less aggressive making these be easier.
