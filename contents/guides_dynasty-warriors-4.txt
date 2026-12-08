@@ -1219,8 +1219,9 @@ This is one to do when you have Lv. 10 or 11 weapons with Mixjoy so you can rack
 
 +++ Campaign for Cheng Du Liu Zhang's Surrender
 * You must capture Li Yan.
-* Do not approach Liu Xun until all the other generals are dealt with, sub offices included.
-* When the enemy reinforcements arrive do not defeat Ma Chao/Pang De until all the other generals are defeated.
+* Do not approach Liu Xun until all the other generals are dealt with, sub offices included. Liu Zhang should consider surrendering now.
+* Defeat Liu Xun and when the enemy reinforcements arrive do not defeat Ma Chao/Pang De until all the other generals are defeated first.
+ * If the gate opens and Liu Zhang is on the field before any of this he will not surrender, this will happen if Guan Ping gets defeated by Ma Chao/Pang De.
 
 +++ Lu Bu's Revolt Checklist
 Fan Chou, Guo Si, Li Jue, Xu Rong, Hu Zhen, Wang Fang, Li Meng, Dong Min, Li Ru, Zhao Cen, Niou Fu, Hua Xiong
