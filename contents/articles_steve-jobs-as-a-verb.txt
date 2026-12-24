@@ -2,7 +2,7 @@
 @author: Perseonn Balthasaar
 @updated: 2026-12-24
 
-I admire Apple Inc., their hardware, their ecosystem, and theior ease of use, but I am not a fan of their pricing scheme and certainly not a fan of Steve Jobs. The guy has a remarkable vision, but his twilight years are headscratching. I wonder if I can coin the verb steve-jobs describing his twilight years?
+I admire Apple Inc., its hardware, its ecosystem, and its ease of use, but I am not a fan of its pricing scheme, and certainly not of Steve Jobs himself. The guy has a remarkable vision, but his choices in his twilight years are baffling. I wonder if I can coin the verb "steve-jobs" to describe his twilight years?
 
 + Dictionary Entry
 **steve-jobs**
@@ -18,16 +18,16 @@ I admire Apple Inc., their hardware, their ecosystem, and theior ease of use, bu
 These are not necessary for the definition, but may appear in particularly authentic specimens:
 * Neglecting personal hygiene.
 * Being wealthy enough to afford virtually any legitimate treatment.
-* Having complicated family relationships.
+* Wardrobe consistently filled with turtle-necks. Black turtle-necks.
 * Refusing to acknowledge an existing daughter.
 
 ++ Linguistic Considerations
-Steve-jobs isn't quite synonymous with medical quackery or medical negligence. The defining characteristic is having the means and knowledge to pursue effective treatment, yet voluntarily choosing an ineffective alternative despite the consequences. This verb is a combination of:
+Steve-jobs isn't quite synonymous with medical quackery or medical negligence. The defining characteristic is having the means and opportunity to pursue effective treatment, yet voluntarily choosing an ineffective alternative despite the consequences. This verb is a combination of:
 * Medical denialism.
 * Wealth-induced overconfidence.
-* Alternative medicine obsession.
+* Alternative-medicine obsession.
 * Self-destructive stubbornness.
 
 [[include comp:alert-info
-|text=As a historical reference and FYI, Steve Jobs's pancreatic neuroendocrine tumor was a relatively uncommon form of pancreatic cancer, and the precise relationship between his treatment choices and his death is more complicated than the popular shorthand suggests.
+|text=For historical context, Steve Jobs's pancreatic neuroendocrine tumor was a relatively uncommon form of pancreatic cancer, and the precise relationship between his treatment choices and his death is more complicated than the popular shorthand suggests.
 ]]
