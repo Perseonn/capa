@@ -28,6 +28,6 @@ Steve-jobs isn't quite synonymous with medical quackery or medical negligence. T
 * Alternative medicine obsession.
 * Self-destructive stubbornness.
 
-[[include alert:info
+[[include comp:alert-info
 |text=As a historical reference and FYI, Steve Jobs's pancreatic neuroendocrine tumor was a relatively uncommon form of pancreatic cancer, and the precise relationship between his treatment choices and his death is more complicated than the popular shorthand suggests.
 ]]
