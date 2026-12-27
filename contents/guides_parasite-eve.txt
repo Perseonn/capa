@@ -3,18 +3,18 @@
 @updated: 2026-12-26
 @wip
 
-Parasite Eve is an urban survival bio-horror for the PlayStation. It uses pre-rendered backgrounds and free running, somewhat reminiscent of the controls in Final Fantasy VII, but up is up instead of whatever up is on FFVII. Its battle system remains unique to this day, which was sadly abandoned on the --coughnonexistentcough-- sequels. The horror elements can be overwhelming if you're squeamish.
+Parasite Eve is an urban survival bio-horror game for the PlayStation. It uses pre-rendered backgrounds and free-running, somewhat reminiscent of the controls in Final Fantasy VII, but up is up instead of whatever up is on FFVII. Its battle system remains unique to this day, which was sadly abandoned in the --coughnonexistentcough-- sequels. The horror elements can be overwhelming if you're squeamish.
 
 If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of this writing, the game has yet to be released, and only its demo is available.
 
 + About the Guide
 * This guide is intended to be an easy-to-read checklist rather than a conventional walkthrough filled with unnecessary narration.
-* Some instruction might be too specific, for example, elevator panels. This is because the game is quite obtuse on how to examine things, one of which can lead to game over and redoing a boss if not approached properly.
- * Save instructions are only provided when the next section have a chance of failure regardless of how powerful Aya is.
-* **This guide's focus is on the main progression and selected visually obscure optional routes,** so it intentionally omits most optional items and encounters; the guide provides the map, and you, as the player, should explore and find the items stashes yourself.
+* Some instruction might be overly specific, for example, elevator panels. This is because the game is quite obtuse on how to examine things, one of which can lead to game over and redoing a boss if not approached properly.
+ * Save instructions are only provided when the next section carries a risk of failure, regardless of how powerful Aya is.
+* **This guide's focus is on the main progression and selected visually obscure optional routes.** It intentionally omits most optional items and encounters; use the maps as a reference, and feel free to explore and find the item caches yourself.
 * Text in square brackets [like this] describes a room or screen.
  * For example, [Piano Room] indicates a room containing a piano.
-* Directions are always absolute the D-pad: going north means pressing up on your D-pad or analog stick.
+* **Directions are always relative to the D-pad, not the screen**: north means pressing up on your D-pad or analog stick.
  * Few exception exists such as "left of the monitor", which indicates relative direction with the object as reference.
 * Maps were based on Parasite Eve Wikia, which I think was scanned from a strategy guide.
 
@@ -31,12 +31,12 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * Go through the door. Arrive at [Basement Hall].
 
 ++ Basement Hall
-* [Basement Hall] Go to the end of the hall, and go the through double door at the west wall. This is a save room.
+* [Basement Hall] Go to the end of the hall, and go through double doors at the west wall. This is a save room.
 * [Save Room]
  * Examine the red body until it falls.
  * Examine the fallen red body.
  * Get {{Theater Key}}.
-* [Basement Hall] There'are several doors on this hall. Feel free to explore all of them for items using the {{Theater Key}}
+* [Basement Hall] There are several doors on this hall. Feel free to explore all of them for items using the {{Theater Key}}
 * [Basement Hall] Go to the door at the west wall, just south of the previous double door.
 * [Actress' Room] Examine the book near the dresser's mirror.
  * Get {{Rehearse Key}}.
@@ -82,7 +82,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * (Optional) Examine the bed corner nearest to the red body's head to move the bed. This exact region is pretty small, so try a lot.
   * (Optional) Get {{M203}} from the cabinet.
 +++ Step 2: Go to Theatre and Theatre Backstage
-* [Zoo Main Hub Door Hallway] Go to the east, past the double doors.
+* [Zoo Main Hub Door Hallway] Go east, past the double doors.
  * If you end up on [Glass Walkway] without a visible red chest, you were not on [Zoo Main Hub Door Hallway], but on [Zoo Main Hub].
 * [Glass Walkway with red chest] Go north.
 * [Winding path with bench, trash can, and a lion statue] Go north west. Open the door with {{Zoo Key}}
@@ -106,7 +106,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 
 + Day 3: Selection
 * Go outside.
-* [Apartment front] Go west .
+* [Apartment front] Go west.
 * [Gun Shop Entrance] Go inside the Gun Shop.
 * [Apartment front] Go east.
 * [Pharmacy Entrance] Go inside the Pharmacy.
@@ -159,11 +159,11 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * Examine the left lever, repair wires, then power on.
  * Go east.
 * [B1 Elevator Hall] Examine the elevator button, to the right of the east elevator.
-++ Step 5: Valve Something and Get to 13F
+++ Step 5: Activate the Valve and Reach 13F
 * [1F Elevator Hall] Follow the girl.
 * [Ward 1] Talk to the nurse.
  * Go east.
-* [Ward 2] Get {{Green Cardkey}} .
+* [Ward 2] Get {{Green Cardkey}}.
 * [1F Elevator Hall] Examine the Green Panel.
 * [Storage Hall] Go to the door on the north-east wall.
 * [Tanks Room] Examine the leftmost valve in the south-east corner.
@@ -237,7 +237,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * Return to [1F Main Hall].
 * [1F Main Hall] Go north and follow the path until [Scorpion Exhibit]
 * [Scorpion Exhibit] Go west to [Canoe Hall]
-+++ Step 3: Step 3: Go to Stone Heads
++++ Step 3: Go to Stone Heads
 * [Canoe Hall] Go north, past the stairs.
 * [Stone Head] Turn back and return to the previous area. A cutscene should play.
 +++ Step 4: Go to Broken Windows Exhibit
@@ -267,13 +267,13 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 +++ Step 7: Go to Triceratops Exhibit
 * [Raptor or so Exhibit] Go north.
 * [Under Triceratops Exhibit] Go up the stairs.
-* [Triceratops Exhibit] Note that The north door can be unlocked with {{Klamp Key}}.
+* [Triceratops Exhibit] (Optional) The north door can be unlocked with {{Klamp Key}}.
  * Go south for a battle.
  * Go south for a scene.
 +++ Step 8: Go to Triceratops Exhibit, Again
 * [1F Main Hall] Go to 3F using the elevator.
  * (Optional) This would be the best time to finish Chrysler Building on EX Game.
-* [3F Main Hall] Go north and follow the hallway until we reach a stairwell.
+* [3F Main Hall] Go north and follow the hallway until you reach a stairwell.
 * [3F-2F Stairway] Go south to [Triceratops Exhibit].
 * [Triceratops Exhibit] Go south.
 * [Destination] Climbing the stairs and going through the door is a [Point of no Return], you will not be able to finish Warehouse of Chrysler Building after.
@@ -282,7 +282,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 
 ++ Nimitz
 * Go west.
-* [Save Room] About Engraving: Engraving an equipment allows you to give it a custom name and carry it to EX Game (New Game+).
+* [Save Room] About Engraving: Engraving equipment allows you to give it a custom name and carry it over to EX Game (New Game+).
 * (Optional) Get supplies from the navy.
 * Save game.
 * Go east, back to the deck.
@@ -298,7 +298,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * Notice the grate bridge on the south-east, on top of the pipes. You can walk over that, but you cannot enter from its sides. You must enter it from the horizontal side by going east first, then south. It is deceptively longer than it looks!
  * When you are ready, advance the dialogue.
 
-[[image how-to-aproach-this-goddamn-grate.avif | How to approach this goddamn grate-bridge]]
+[[image how-to-approach-this-goddamn-grate.avif | How to approach this goddamn grate-bridge]]
 
 ++ Hell's Kitchen
 * Cross the grate-bridge on the south-east by going east first, then south so you don't get stuck between the grate-bride and the pipe.
@@ -307,8 +307,8 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * Follow the path.
 
 + About Chrysler Building
-* Chrysler Building is a 70 floor dungeon with random layout.
- * There are 77 floors in total, but the last 7 is fixed.
+* The Chrysler Building has 77 floors in total.
+ * 70 dungeon floors with randomized layouts, followed by 7 fixed floors.
  * Each 10th floor have a boss.
  * Defeating a boss will give you a card key and access to the boss floor and 9 floors below it.
 * Chrysler Building is accessible from Day 2 in EX Game.
@@ -316,5 +316,5 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * Chrysler Building is not accessible after meeting Eve in Museum, labeled [Point of no Return] on this guide.
 * Finishing Chrysler Building will show alternate ending.
  * And also will softlock your gameplay, no option to save, carry over things, engrave, etc, nada. You have to reset the PlayStation.
- * Save after 70F boss, return to a savepoint somewhere, and make a final save before the final climb.
-* To transfer your weapon and armor from chrysler building run, you will need to clear the game by going to [Point of no Return]
+ * Save after 70F boss, return to a save point somewhere, and make a final save before the final climb.
+* To transfer your weapon and armor from Chrysler Building run, you will need to clear the game by going to [Point of no Return]
