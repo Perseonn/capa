@@ -2,26 +2,28 @@
 @author: Perseonn Balthasaar
 @updated: 2026-12-26
 
-Parasite Eve is an urban survival bio-horror game for the PlayStation. It uses pre-rendered backgrounds and free-running, somewhat reminiscent of the controls in Final Fantasy VII, but up is up instead of whatever up is on FFVII. Its battle system remains unique to this day, which was sadly abandoned in the --coughnonexistentcough-- sequels. The horror elements can be overwhelming if you're squeamish.
+Parasite Eve is an urban survival bio-horror game for the PlayStation. It uses pre-rendered backgrounds and free-running, somewhat reminiscent of the controls in Final Fantasy VII, but up is up instead of whatever up is on FFVII. Its battle system remains unique to this day, which was sadly abandoned in the --coughnonexistcough-- sequels. The horror elements can be overwhelming if you're squeamish.
 
 If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of this writing, the game has yet to be released, and only its demo is available.
 
 + About the Guide
 * This guide is intended to be an easy-to-read checklist rather than a conventional walkthrough filled with unnecessary narration.
-* Some instructions might be overly specific, for example, elevator panels. This is because the game is quite obtuse on how to examine things, one of which can lead to game over and redoing a boss if not approached properly.
+* Some instructions might be overly specific, for example, elevator panels.
+ * The game can be quite obtuse about how to examine things. 
+  * One particular interaction can even lead to a game over and force you to redo a boss if you approach it incorrectly.
  * Save instructions are only provided when the next section carries a risk of failure, regardless of how powerful Aya is.
 * **This guide's focus is on the main progression and selected visually obscure optional routes.** It intentionally omits most optional items and encounters; use the maps as a reference, and feel free to explore and find the item caches yourself.
 * Text in square brackets [like this] describes a room or screen.
  * For example, [Piano Room] indicates a room containing a piano.
 * **Directions are always relative to the D-pad, not the screen**: north means pressing up on your D-pad or analog stick.
- * Few exception exists such as "left of the monitor", which indicates relative direction with the object as reference.
+ * A few exception exists such as "left of the monitor", which indicates relative direction with the object as reference.
 * Maps were based on Parasite Eve Wikia, which I think was scanned from a strategy guide.
 
 + Day 1: Resonance
 
 ++ Carnegie Hall
-* Go inside to the theatre hall.
- * If you are disturbed by the theatre hall cutscene, turn off the game now.
+* Go north to the theater hall.
+ * If you are disturbed by the theater hall cutscene, turn off the game now.
 * Go to the stage.
 * Talk to actress.
 * Examine the hole.
@@ -85,18 +87,18 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 
 [[image central-park-getting-zoo-key.avif | The Zoo Key.]]
 
-+++ Step 2: Go to Theatre and Theatre Backstage
++++ Step 2: Go to Theater and Theater Backstage
 * [Zoo Main Hub Door Hallway] Go east, past the double doors.
  * If you end up on [Glass-roofed Walkway] without a visible red chest, you were not on [Zoo Main Hub Door Hallway], but on [Zoo Main Hub].
 * [Glass-roofed Walkway with Red Chest] Go north.
 * [Winding path with bench, trash can, and a lion statue] Go north west. Open the door with {{Zoo Key}}
 * [T intersection with red body] Go north.
-* [Theatre Entrance] Go north.
-* [Theatre] Return to [Theatre Entrance].
-+++ Step 3: Go to Theatre Backstage
-* [Theatre Entrance] Go east.
-* [Theatre Backstage] Talk to Eve.
-* [Theatre Entrance] Go south.
+* [Theater Entrance] Go north.
+* [Theater] Return to [Theater Entrance].
++++ Step 3: Go to Theater Backstage
+* [Theater Entrance] Go east.
+* [Theater Backstage] Talk to Eve.
+* [Theater Entrance] Go south.
 +++ Step 4: Follow the Girl South-West
 * [T intersection with red body] Go west.
 * [Path with Pavilion] Go west.
@@ -126,9 +128,9 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * Talk to Wayne.
 * Go to Kennels.
  * Talk to Cathy.
-* A cutscene with Ben should trigger after leaving the screen.
- * This cutscene should trigger once you've completed all three required steps above, regardless of their order: Warner, Wayne, Cathy.
- * Note that talking to Chaty changes the music, but you cannot proceed to 2F until all three events cleared.
+* A cutscene with Ben should trigger when you leave the screen, provided you have completed all three required interactions above.
+ * The interaction can be completed regardless of the order: Warner, Wayne, Cathy.
+  * Note that talking to Cathy changes the music, but you cannot proceed to 2F until all three events are cleared.
 * Follow Ben.
 
 + Day 4: Conception
@@ -143,7 +145,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [South-West Elevator] Examine the elevator panel, twice.
 ++ Step 1: Get Fuse 1
 * [B1 Elevator Hall] Go south.
-* [B1 Bucket & Mop Corridor] Go to the north east door, on the right wall.
+* [B1 Bucket & Mop Corridor] Go to the north-east door, on the right wall.
 * [Fuse 1 Room] Get {{Fuse 1}}.
  * Go north-west.
 ++ Step 2: Get Autopsy Key
@@ -152,13 +154,13 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [Save Room with Autopsy Key] Get {{Autopsy Key}} from the desk drawer to the right of the save phone.
 ++ Step 3: Get Fuse 2 and Blue Cardkey
 * [B1 Bucket & Mop Corridor] Go to the south east door, on the right wall.
-* [Autopsy Room] Go to the north east door.
+* [Autopsy Room] Go to the north-east door.
 * [Hazmat & Fuse 2 Room] Get the {{Blue Cardkey}} from the red body on the west.
  * Get the {{Fuse 2}} from the shiny dot on top of the first aid box on the north-east corner of the room.
 ++ Step 4: Get Fuse 3
 * [Blue Keycard Reader Corridor] Examine the blue panel.
 * [Fusebox room] Go to door on the east wall.
-* [Glass Door & Fuse 3 Room] Get the {{Fuse 3}} from the shiny dot thing on the south-east end of this room.
+* [Glass Door & Fuse 3 Room] Get the {{Fuse 3}} from the shiny dot thing on the south-east corner of this room.
 ++ Step 5: Fix the Fusebox
 * [Fusebox Room] Examine the fusebox.
  * Examine the right panel 3 times.
@@ -174,10 +176,10 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [Storage Hall] Go to the door on the north-east wall.
 * [Tanks Room] Examine the leftmost valve in the south-east corner.
 * [1F Elevator Hall] Go to 13th Floor.
-* [13F Elevator Hall] Go to south west door.
+* [13F Elevator Hall] Go to south-west door.
 * [Push Something Room] Examine the arrow on the west side of the room.
  * Examine the stove where the arrow points at, from the side that the arrow points.
-  * You need to examine the arrow first and only thern you can move the stove if examined fro the direction. Yes, it is that specific to move the stove away.
+  * You must examine the arrow first. Only then can you move the stove by examining it from the direction the arrow points. Yes, it is that specific.
  * Examine the red button.
  * Go through the north door.
 * [Kennels] Go north.
@@ -204,7 +206,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 [[image sewers.avif | Sewer Map and Quick Walk]]
 +++ Step 1: Go to Grand Sewer Hub
 * [Sewer Entrance] Go west.
-* [Sewer 1st Intersection] Go south-east, and follow the path south-east.
+* [Sewer 1st Intersection] Go south-east, and follow the path to the south-east.
 * [Grand Sewer Hub] Climb the ladder.
 +++ Step 2: Go to Control Room
 * [Grand Sewer Upper Floor] Go south-east.
@@ -233,8 +235,8 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * On EX Game, the Chrysler Building becomes accessible on Day 2. However, consider returning on Day 5 after defeating the T-Rex and reaching a higher level before attempting its upper floors.
 
 ++ (Optional) Warehouse
-* Get {{Warehouse Key}} from the shiny dot near the barrels on the soth corner of the room.
 [[image warehouse.avif | Warehouse Map]]
+* Get {{Warehouse Key}} from the shiny dot near the barrels on the south corner of the [Warehouse Key Room].
 
 ++ Museum
 [[image museum.avif | Museum Map and Quick Walk]]
@@ -252,7 +254,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 +++ Step 4: Go to Broken Windows Exhibit
 * [1F-2F Stairway] Climb the stairs.
 * [2F-1F Stairway] Go north.
-* [2F Stone Head] Go north east.
+* [2F Stone Head] Go north-east.
 * [2F Fire Exit] Climb the ladder to 3F.
 * [3F Fire Exit] Go to Main Hall 3F.
 * [3F Main Hall] Go to west door.
@@ -285,7 +287,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [3F Main Hall] Go north and follow the hallway until you reach a stairwell.
 * [3F-2F Red Button Stairway] Go south to [Triceratops Exhibit].
 * [Triceratops Exhibit] Go south.
-* [Destination] Climbing the stairs and going through the door is a [Point of no Return], you will not be able to finish Warehouse of Chrysler Building after.
+* [Destination] Climbing the stairs and going through the door is a [Point of no Return]. You will no longer be able to finish the Warehouse or Chrysler Building afterward.
 
 + Day 6: Liberation
 
@@ -304,13 +306,13 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [Stairs] go south, down the stairs.
 * [Another T Intersection] Go north, then down the ladder.
 * [Boiler Room] Go south, examine the control panel with red light. Don't advance the dialogue. **DO NOT ADVANCE THE DIALOGUE.** Read the notice below first:
- * Notice the grate bridge on the south-east, on top of the pipes. You can walk over that, but you cannot enter from its sides. You must enter it from the horizontal side by going east first, then south. It is deceptively longer than it looks!
+ * Notice the grate bridge on the south-east, on top of the pipes. You can walk across it, but you cannot step onto it from either side. You must approach it from the horizontal end by going east first, then south. It is deceptively longer than it looks!
  * When you are ready, advance the dialogue.
 
 [[image how-to-approach-this-goddamn-grate.avif | How to approach this goddamn grate-bridge]]
 
 ++ Hell's Kitchen
-* Cross the grate-bridge on the south-east by going east first, then south so you don't get stuck between the grate-bride and the pipe.
+* Cross the grate-bridge on the south-east by going east first, then south so you don't get stuck between the grate-bridge and the pipe.
  * Alternatively, run around the threat from the east side.
  * Climb the stairs on the south-west.
 * Follow the path.
@@ -318,12 +320,12 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 + About Chrysler Building
 * The Chrysler Building has 77 floors in total.
  * 70 dungeon floors with randomized layouts, followed by 7 fixed floors.
- * Each 10th floor have a boss.
+ * Each tenth floor have a boss.
  * Defeating a boss will give you a card key and access to the boss floor and 9 floors below it.
 * Chrysler Building is accessible from Day 2 in EX Game.
- * You will be typically too weak to clear Chrysler building on Day 2, on just Round 2 of EX Game.
+ * You will be typically too weak to clear Chrysler Building on Day 2, on just Round 2 of EX Game.
 * Chrysler Building is not accessible after meeting Eve in Museum, labeled [Point of no Return] on this guide.
-* Finishing Chrysler Building will show alternate ending.
- * And also will softlock your gameplay, no option to save, carry over things, engrave, etc, nada. You have to reset the PlayStation.
+* Finishing Chrysler Building will show the alternate ending.
+ * And also will softlock your game. There will be no option to save, carry over things, engrave, nada. You have to reset the PlayStation.
  * Save after 70F boss, return to a save point somewhere, and make a final save before the final climb.
-* To transfer your weapon and armor from Chrysler Building run, you will need to clear the game by going to [Point of no Return]
+* To transfer your weapon and armor from your Chrysler Building run, you will need to clear the game by going to [Point of no Return]
