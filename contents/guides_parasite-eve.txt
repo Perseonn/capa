@@ -7,8 +7,16 @@ Parasite Eve is an urban survival bio-horror for the PlayStation. It uses pre-re
 
 If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of this writing, the game has yet to be released, and only its demo is available.
 
-This guide is intended to be an easy-to-read checklist rather than a conventional walkthrough filled with unnecessary narration. **This guide's  focus is on the main progression and selected obscure optional routes.** It intentionally omits most optional items and encounters; refer to the maps for item locations, and feel free to explore. Text in square brackets [like this] describes a room or screen. For example, [Piano Room] indicates a room containing a piano. Directions are always relative to the screen: going north means pressing up on your D-pad or analog stick.
-
++ About the Guide
+* This guide is intended to be an easy-to-read checklist rather than a conventional walkthrough filled with unnecessary narration.
+* Some instruction might be too specific, for example, elevator panels. This is because the game is quite obtuse on how to examine things, one of which can lead to game over and redoing a boss if not approached properly.
+ * Save instructions are only provided when the next section have a chance of failure regardless of how powerful Aya is.
+* **This guide's focus is on the main progression and selected visually obscure optional routes,** so it intentionally omits most optional items and encounters; the guide provides the map, and you, as the player, should explore and find the items stashes yourself.
+* Text in square brackets [like this] describes a room or screen.
+ * For example, [Piano Room] indicates a room containing a piano.
+* Directions are always absolute the D-pad: going north means pressing up on your D-pad or analog stick.
+ * Few exception exists such as "left of the monitor", which indicates relative direction with the object as reference.
+* Maps were based on Parasite Eve Wikia, which I think was scanned from a strategy guide.
 
 + Day 1: Resonance
 
@@ -28,7 +36,7 @@ This guide is intended to be an easy-to-read checklist rather than a conventiona
  * Examine the red body until it falls.
  * Examine the fallen red body.
  * Get {{Theater Key}}.
-* [Basement Hall] There'are several doors on this hall. Feel free to explore all of them for items. Using the {{Theater Key}}
+* [Basement Hall] There'are several doors on this hall. Feel free to explore all of them for items using the {{Theater Key}}
 * [Basement Hall] Go to the door at the west wall, just south of the previous double door.
 * [Actress' Room] Examine the book near the dresser's mirror.
  * Get {{Rehearse Key}}.
@@ -63,39 +71,38 @@ This guide is intended to be an easy-to-read checklist rather than a conventiona
 * Exit to Map.
 
 ++ Central Park
-* [Entrance with Daniel] Go inside the park.
-* [Save area with Police Car] Follow the path.
+[[image central-park.avif | Central Park Map and Quick Walk]]
++++ Step 1: Get Zoo Key
+* [Entrance with Daniel] Go inside the park and follow the path to [Zoo Entrance]
 * [Zoo Entrance with 5 Lights] Enter the Zoo from the middle door.
 * [Zoo Main Hub] Approach the north-west door. Note the screen change.
 * [Zoo Main Hub Door Hallway] Go through the north-west door.
 * [Save room with red body] Examine the drawer on the left of the monitor.
  * Get {{Zoo Key}}.
  * (Optional) Examine the bed corner nearest to the red body's head to move the bed. This exact region is pretty small, so try a lot.
- * (Optional) Get {{M203}} from the cabinet.
-* [Zoo Main Hub Door hallway] Go to the east, past the double doors.
- * If you end up on [Glass walkway] without a visible red chest, you were not on [Zoo Main Hub Door Hallway], but on [Zoo Main Hub].
-* [Glass walkway with red chest] Go north.
-* [Winding path with bench, trach can, and a lion statue] Go north west.
+  * (Optional) Get {{M203}} from the cabinet.
++++ Step 2: Go to Theatre and Theatre Backstage
+* [Zoo Main Hub Door Hallway] Go to the east, past the double doors.
+ * If you end up on [Glass Walkway] without a visible red chest, you were not on [Zoo Main Hub Door Hallway], but on [Zoo Main Hub].
+* [Glass Walkway with red chest] Go north.
+* [Winding path with bench, trash can, and a lion statue] Go north west. Open the door with {{Zoo Key}}
 * [T intersection with red body] Go north.
 * [Theatre Entrance] Go north.
-* [Theatre] Go west.
+* [Theatre] Return to [Theatre Entrance].
++++ Step 3: Go to Theatre Backstage
 * [Theatre Entrance] Go east.
-* [Theatre, from backstage] Talk to Eve.
+* [Theatre Backstage] Talk to Eve.
 * [Theatre Entrance] Go south.
-* Follow the girl, she is going south-west, here's the details.
- * [T intersection with red body] Go west.
- * [Path with Pavilion] Go west.
- * [Squiggly multiple T intersection] Go south.
- * [Path with bridge, and red chest to the south] Go south-west.
- * [Squiggly multiple T intersection with chest in the middle] Go south-west.
- * [Path with 6 lights] Go south.
- * [Large bridge] Go south.
- * [Fountain Plaza] Go north to the yellow hall.
- * [Hall with yellow light] Go north.
- * [Path with stairway] Go north.
- * [Save area] Go east.
- * [Big clearance area] Go east.
- * [Horse Carriage] Talk to Eve, then examine the seat on the carriage.
++++ Step 4: Follow the Girl
+* [T intersection with red body] Go west.
+* [Path with Pavilion] Go west.
+* [Squiggly multiple T Intersection] Go south.
+* [Path with Bridge, and red chest to the south] Go south-west.
+* [Squiggly Multiple T Intersection with chest in the middle] Go south-west.
+* [Path with 6 lights] Follow the path until [Fountain Plaza].
+* [Fountain Plaza] Go north to the yellow hall.
+* [Hall with Yellow Light] Go north, and follow the path until the end.
+* [Horse Carriage] Talk to Eve, then examine the seat on the carriage.
 
 + Day 3: Selection
 * Go outside.
@@ -126,42 +133,48 @@ This guide is intended to be an easy-to-read checklist rather than a conventiona
 * Go to Criminal ID Lab on 3F.
 
 ++ Hospital
-* [Save room reception] Go west.
-* [1F elevator hall] Examine the elevator button.
-* [South west elevator] Examine the elevator panel, twice.
-* [B1 elevator hall] Go south.
-* [B1 T intersection] Go to the north east door, on the right wall.
+[[image hospital-map.avif | Hospital Map and Quick Walk]]
+* [Save Room Reception] Go west.
+* [1F Elevator Hall] Examine the elevator button.
+* [South-West Elevator] Examine the elevator panel, twice.
+++ Step 1: Get Fuse 1
+* [B1 Elevator Hall] Go south.
+* [B1 T Intersection] Go to the north east door, on the right wall.
 * [Fuse 1 Room] Get {{Fuse 1}}.
-* [B1 T intersection] Go to the north door.
-* [Save room with Autopsy Key] Get {{Autopsy Key}} from the desk drawer to the east of the save phone.
-* [B1 T intersection] Go to the south east door, on the right wall.
+++ Step 2: Get Fuse 2 and Blue Cardkey
+* [B1 T Intersection] Go to the north door.
+* [Save Room with Autopsy Key] Get {{Autopsy Key}} from the desk drawer to the east of the save phone.
+* [B1 T Intersection] Go to the south east door, on the right wall.
 * [Autopsy Room] Go to the north east door.
-* [Hazmat Room] Get the {{Blue Cardkey}} from the red body on the west.
+* [Hazmat & Fuse 2 Room] Get the {{Blue Cardkey}} from the red body on the west.
  * Get the {{Fuse 2}} from the glowing thing on the first aid box on the north east.
-* [B1 T intersection] Go to the north east corridor, all the way until blue panel.
-* [Blue keycard corridor] Examine the blue panel.
+++ Step 3: Get Fuse 3
+* [B1 T Intersection] Go to the north east corridor, all the way until blue panel.
+* [Blue Keycard Corridor] Examine the blue panel.
 * [Fusebox room] Go to door on the right wall.
-* [Fuse 3 room with glass door] Get the {{Fuse 3}} on south east end of this room.
-* [Fusebox room] Examine the fusebox.
+* [Glass Door & Fuse 3 Room] Get the {{Fuse 3}} on south east end of this room.
+++ Step 4: Fix the Fusebox
+* [Fusebox Room] Examine the fusebox.
  * Examine the right panel 3 times.
- * Examine the left lever, repair wires, then toggle power on.
+ * Examine the left lever, repair wires, then power on.
  * Go east.
-* [B1 elevator hall] Examine the elevator button, to the right of the east elevator.
-* [1F elevator hall] Follow the girl.
-* [Ward] Talk to the nurse.
+* [B1 Elevator Hall] Examine the elevator button, to the right of the east elevator.
+++ Step 5: Valve Something and Get to 13F
+* [1F Elevator Hall] Follow the girl.
+* [Ward 1] Talk to the nurse.
  * Go east.
-* [East Ward] Get {{Green Cardkey}} .
-* [1F elevator hall] Examine the green panel.
-* [Storage hall] Go to the door on the north-east wall.
-* [Tanks room] Examine the leftmost valve in the south-east corner.
-* [1F elevator hall] Go to 13th Floor.
-* [13F elevator hall] Go to south west door.
-* [13F south west room] Examine the arrow on the west side of the room.
+* [Ward 2] Get {{Green Cardkey}} .
+* [1F Elevator Hall] Examine the Green Panel.
+* [Storage Hall] Go to the door on the north-east wall.
+* [Tanks Room] Examine the leftmost valve in the south-east corner.
+* [1F Elevator Hall] Go to 13th Floor.
+* [13F Elevator Hall] Go to south west door.
+* [Push Something Room] Examine the arrow on the west side of the room.
  * Examine the stove where the arrow points at, from the side that the arrow points. Yes, it is that specific to move the stove away.
  * Examine the red button.
  * Go through the north door.
 * [Kennels] Go north.
-* [Save room with elevator] Examine the two shiny dots on the ground:.
+* [Save Room with Elevator] Examine the two shiny dots on the ground.
  * One shiny dot is on top of the blue paper with a green-ish paper above it.
  * One shiny dot is on top of the papers near the toppled tube storage.
  * Get {{Elevator Key}} after examining both shiny dots.
@@ -179,23 +192,27 @@ This guide is intended to be an easy-to-read checklist rather than a conventiona
 * Talk to Maeda.
 
 ++ Sewers
+[[image sewers.avif | Sewer Map and Quick Walk]]
++++ Step 1: Go to Grand Sewer Hub
 * [Sewer Entrance] Go west.
-* [Sewer 1st Intersection] Go south-east.
+* [Sewer 1st Intersection] Go south-east, and follow the path south-east.
 * [Grand Sewer Hub] Climb the ladder.
++++ Step 2: Go to Control Room
 * [Grand Sewer Upper Floor] Go south-east.
 * [Large Tank Room] Go north-east, climb the stairs.
-* [Control Room] Examine the control panel. Do this in the following order:.
+* [Control Room] Examine the control panel. Do this in the following order:
  * Turn On Master Power.
  * Activate Pump 1.
  * Activate Pump 2.
  * Turn Off Master Power.
  * Go to the north door.
-* [Pumped Pipe] Go east.
+* [Large Pipe] Go east.
 
 ++ Subway
+[[image subway.avif | Subway Map and Quick Walk]]
 * [Subway Tracks 1] Go north.
  * (Optional) Before going north, climb the platform for save point.
-* [Birdge] Go north.
+* [Bridge] Go north.
  * Get {{Gate Key}} from the cop.
  * Return to [Subway Tracks 1].
 * [Subway Tracks 1] Climb the platform.
@@ -206,44 +223,60 @@ This guide is intended to be an easy-to-read checklist rather than a conventiona
 * You can go to warehouse for extra items.
 * On EX Game, the Chrysler Building becomes accessible on Day 2. However, consider returning on Day 5 after defeating the T-Rex and reaching a higher level before attempting its upper floors.
 
+++ (Optional) Warehouse
+* Obtain {{Warehouse Key}}, that's it.
+[[image warehouse.avif | Warehouse Map]]
+
 ++ Museum
-* Follow the figure until combat.
+[[image museum.avif | Museum Map and Quick Walk]]
+
++++ Step 1: Get Into Battle
+* Follow the figure until battle.
  * Note that the figure goes through the south door of the west wall. There's also the north door. The north door leads to T-Rex Exhibition Room.
-* Return to [Main Hall].
-* [Main Hall] Go north and follow the path until [Canoe Hall].
++++ Step 2: Go to Scorpion Exhibit
+* Return to [1F Main Hall].
+* [1F Main Hall] Go north and follow the path until [Scorpion Exhibit]
+* [Scorpion Exhibit] Go west to [Canoe Hall]
++++ Step 3: Step 3: Go to Stone Heads
 * [Canoe Hall] Go north, past the stairs.
 * [Stone Head] Turn back and return to the previous area. A cutscene should play.
++++ Step 4: Go to Broken Windows Exhibit
 * [1F-2F Stairway] Climb the stairs.
 * [2F-1F Stairway] Go north.
 * [2F Stone Head] Go north east.
 * [2F Fire Exit] Climb the ladder to 3F.
 * [3F Fire Exit] Go to Main Hall 3F.
 * [3F Main Hall] Go to west door.
-* [Stegosaurus Exhibit] Go through the broken window.
+* [Broken Window Exhibit] Go through the broken windows.
++++ Step 5: Go to Security Office, 2F
 * [3F Ledge] Go east, drop to 2F.
 * [2F Ledge] Go west.
 * [Pteranodon Exhibit] Go east.
-* [2F Main Hall] Go north, follow the path.
-* [2F Security Office] Examine the monitors.
+* [2F Main Hall] Note the door to Research Lab. This area should be familiar from Day 2.
+ * Go north, follow the path.
+* [Security Office] Examine the monitors.
  * Examine the glowing machine to the right of the monitor. Deactivate the alarm.
  * (Optional) Go east from the alarm console, until Aya is not visible, then press down-left until you reach the hidden elevator (~4 sec of holding).
   * (Optional) Go to 4F on the secret elevator.
- * Head to 2F Research Lab.
-* [2F Research Lab] .
+ * Head to [Research Lab].
++++ Step 6: Go to Research Lab, 2F
+* [Research Lab]
  * Get {{Maeda's Gun}}.
  * Get {{Klamp Key}}.
- * Go west twice.
-* [Raptor or so Exhibit].
- * Go north.
-* [2F-3F Stairway] Go up the stairs.
+ * Go west to [Raptor or so Exhibit]
++++ Step 7: Go to Triceratops Exhibit
+* [Raptor or so Exhibit] Go north.
+* [Under Triceratops Exhibit] Go up the stairs.
 * [Triceratops Exhibit] Note that The north door can be unlocked with {{Klamp Key}}.
  * Go south for a battle.
  * Go south for a scene.
-* [1F Main Hall] (Optional) This would be the best time to finish Chrysler Building on EX Game.
- * Go to 3F using the elevator.
++++ Step 8: Go to Triceratops Exhibit, Again
+* [1F Main Hall] Go to 3F using the elevator.
+ * (Optional) This would be the best time to finish Chrysler Building on EX Game.
 * [3F Main Hall] Go north and follow the hallway until we reach a stairwell.
 * [3F-2F Stairway] Go south to [Triceratops Exhibit].
-* [Triceratops Exhibit] Go south, follow the path and stairs.
+* [Triceratops Exhibit] Go south.
+* [Destination] Climbing the stairs and going through the door is a [Point of no Return], you will not be able to finish Warehouse of Chrysler Building after.
 
 + Day 6: Liberation
 
@@ -261,11 +294,27 @@ This guide is intended to be an easy-to-read checklist rather than a conventiona
 * [Corridor] Go north-east.
 * [Stairs] go south, down the stairs.
 * [Another T Intersection] Go north, then down the ladder.
-* [Boiler Room] Go south, examine the control panel with red light. Don't advance the dialogue.
- * Notice the grate bridge on the south-east, on top of the pipes. You can climb that, but you cannot enter from its sides. You must enter it from the horizontal side!.
+* [Boiler Room] Go south, examine the control panel with red light. Don't advance the dialogue. **DO NOT ADVANCE THE DIALOGUE.** Read the notice below first:
+ * Notice the grate bridge on the south-east, on top of the pipes. You can walk over that, but you cannot enter from its sides. You must enter it from the horizontal side by going east first, then south. It is deceptively longer than it looks!
+ * When you are ready, advance the dialogue.
+
+[[image how-to-aproach-this-goddamn-grate.avif | How to approach this goddamn grate-bridge]]
 
 ++ Hell's Kitchen
 * Cross the grate-bridge on the south-east by going east first, then south so you don't get stuck between the grate-bride and the pipe.
  * Alternatively, run around the threat from the east side.
  * Climb the stairs on the south-west.
 * Follow the path.
+
++ About Chrysler Building
+* Chrysler Building is a 70 floor dungeon with random layout.
+ * There are 77 floors in total, but the last 7 is fixed.
+ * Each 10th floor have a boss.
+ * Defeating a boss will give you a card key and access to the boss floor and 9 floors below it.
+* Chrysler Building is accessible from Day 2 in EX Game.
+ * You will be typically too weak to clear Chrysler building on Day 2, on just Round 2 of EX Game.
+* Chrysler Building is not accessible after meeting Eve in Museum, labeled [Point of no Return] on this guide.
+* Finishing Chrysler Building will show alternate ending.
+ * And also will softlock your gameplay, no option to save, carry over things, engrave, etc, nada. You have to reset the PlayStation.
+ * Save after 70F boss, return to a savepoint somewhere, and make a final save before the final climb.
+* To transfer your weapon and armor from chrysler building run, you will need to clear the game by going to [Point of no Return]
