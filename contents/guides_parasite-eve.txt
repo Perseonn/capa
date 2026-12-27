@@ -329,3 +329,13 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * And also will softlock your game. There will be no option to save, carry over things, engrave, nada. You have to reset the PlayStation.
  * Save after 70F boss, return to a save point somewhere, and make a final save before the final climb.
 * To transfer your weapon and armor from your Chrysler Building run, you will need to clear the game by going to [Point of no Return]
+
++ Modification Code
+++ Cheat Engine Table
+If you are running Parasite Eve on Duckstation, you can use this Cheat Engine Table file with Cheat Engine.
+
+[[include comp:button
+|link=https://1drv.ms/u/c/1cf409ac535a4fe7/IQCQ2pW0vEWwTa-QpB_eYaFIAfJ-sUpby_UXSSuUt6r1aQs?e=x94qbs
+|icon-class=fa-solid fa-cloud-arrow-down
+|label=Download from OneDrive
+]]
