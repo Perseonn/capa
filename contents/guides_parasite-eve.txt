@@ -1,7 +1,6 @@
 @title: Parasite Eve
 @author: Perseonn Balthasaar
 @updated: 2026-12-26
-@wip
 
 Parasite Eve is an urban survival bio-horror game for the PlayStation. It uses pre-rendered backgrounds and free-running, somewhat reminiscent of the controls in Final Fantasy VII, but up is up instead of whatever up is on FFVII. Its battle system remains unique to this day, which was sadly abandoned in the --coughnonexistentcough-- sequels. The horror elements can be overwhelming if you're squeamish.
 
@@ -9,7 +8,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 
 + About the Guide
 * This guide is intended to be an easy-to-read checklist rather than a conventional walkthrough filled with unnecessary narration.
-* Some instruction might be overly specific, for example, elevator panels. This is because the game is quite obtuse on how to examine things, one of which can lead to game over and redoing a boss if not approached properly.
+* Some instructions might be overly specific, for example, elevator panels. This is because the game is quite obtuse on how to examine things, one of which can lead to game over and redoing a boss if not approached properly.
  * Save instructions are only provided when the next section carries a risk of failure, regardless of how powerful Aya is.
 * **This guide's focus is on the main progression and selected visually obscure optional routes.** It intentionally omits most optional items and encounters; use the maps as a reference, and feel free to explore and find the item caches yourself.
 * Text in square brackets [like this] describes a room or screen.
@@ -36,17 +35,19 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * Examine the red body until it falls.
  * Examine the fallen red body.
  * Get {{Theater Key}}.
-* [Basement Hall] There are several doors on this hall. Feel free to explore all of them for items using the {{Theater Key}}
+* [Basement Hall] There are several doors on this hall. Feel free to explore all of them for items using the {{Theater Key}}.
 * [Basement Hall] Go to the door at the west wall, just south of the previous double door.
 * [Actress' Room] Examine the book near the dresser's mirror.
  * Get {{Rehearse Key}}.
 * [Basement Hall] Go to the door at the end of the hall [Piano Room].
  * Talk to actress.
+ * Go north-west until screen change, there's a hole on the north-west corner of the room, hidden by the piano.
  * Examine the hole.
 
 +++ Sewers
-* Follow the path.
-* Follow the girl.
+* Go north, follow the path.
+* Follow the girl to the west.
+ * This transition trigger is notoriously wonky, so keep trying.
 * Examine the panel on the left of the locked gate.
 * Follow the path.
 
@@ -54,11 +55,11 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 
 ++ N.Y.P.D. #17
 * Get {{Mod Permit}}.
-* Go to Weapons Department, B1.
+* Go to [Weapons Department], B1.
  * Talk to Wayne.
-* Go to 1F Hall.
+* Go to [1F Hall].
  * Talk to the kid in red.
-* Go to Chief's Office.
+* Go to [Chief's Office].
  * Talk to Baker.
 * Exit to Map.
 
@@ -67,7 +68,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * Go to 2F.
 
 ++ N.Y.P.D. #17
-* Go to Conference Hall.
+* Go to [Conference Hall].
 * Exit to Map.
 
 ++ Central Park
@@ -77,14 +78,17 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [Zoo Entrance with 5 Lights] Enter the Zoo from the middle door.
 * [Zoo Main Hub] Approach the north-west door. Note the screen change.
 * [Zoo Main Hub Door Hallway] Go through the north-west door.
-* [Save room with red body] Examine the drawer on the left of the monitor.
+* [Save Room with Red Body] Examine the drawer on the left of the monitor.
  * Get {{Zoo Key}}.
  * (Optional) Examine the bed corner nearest to the red body's head to move the bed. This exact region is pretty small, so try a lot.
   * (Optional) Get {{M203}} from the cabinet.
+
+[[image central-park-getting-zoo-key.avif | The Zoo Key.]]
+
 +++ Step 2: Go to Theatre and Theatre Backstage
 * [Zoo Main Hub Door Hallway] Go east, past the double doors.
- * If you end up on [Glass Walkway] without a visible red chest, you were not on [Zoo Main Hub Door Hallway], but on [Zoo Main Hub].
-* [Glass Walkway with red chest] Go north.
+ * If you end up on [Glass-roofed Walkway] without a visible red chest, you were not on [Zoo Main Hub Door Hallway], but on [Zoo Main Hub].
+* [Glass-roofed Walkway with Red Chest] Go north.
 * [Winding path with bench, trash can, and a lion statue] Go north west. Open the door with {{Zoo Key}}
 * [T intersection with red body] Go north.
 * [Theatre Entrance] Go north.
@@ -93,24 +97,24 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [Theatre Entrance] Go east.
 * [Theatre Backstage] Talk to Eve.
 * [Theatre Entrance] Go south.
-+++ Step 4: Follow the Girl
++++ Step 4: Follow the Girl South-West
 * [T intersection with red body] Go west.
 * [Path with Pavilion] Go west.
-* [Squiggly multiple T Intersection] Go south.
-* [Path with Bridge, and red chest to the south] Go south-west.
-* [Squiggly Multiple T Intersection with chest in the middle] Go south-west.
+* [Squiggly Multiple T Intersection and a Boulder] Go south-west.
+* [Rectangular Path with Chest on Center] Go south-west.
 * [Path with 6 lights] Follow the path until [Fountain Plaza].
 * [Fountain Plaza] Go north to the yellow hall.
 * [Hall with Yellow Light] Go north, and follow the path until the end.
-* [Horse Carriage] Talk to Eve, then examine the seat on the carriage.
+* [Horse Carriage] Talk to Eve
+ * Examine the seat on the carriage.
 
 + Day 3: Selection
 * Go outside.
-* [Apartment front] Go west.
+* [Apartment Front] Go west.
 * [Gun Shop Entrance] Go inside the Gun Shop.
-* [Apartment front] Go east.
+* [Apartment Front] Go east.
 * [Pharmacy Entrance] Go inside the Pharmacy.
-* [Apartment front] Examine the police car from the front passenger's side.
+* [Apartment Front] Examine the police car from the front passenger's side.
 
 ++ Museum
 * Go inside the museum.
@@ -122,9 +126,9 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * Talk to Wayne.
 * Go to Kennels.
  * Talk to Cathy.
- * Check the orange puddle near the kennel until Aya kneels.
 * A cutscene with Ben should trigger after leaving the screen.
- * This cutscene should trigger once you've completed all four required steps above, regardless of their order: Warner, Wayne, Cathy, and orange puddle.
+ * This cutscene should trigger once you've completed all three required steps above, regardless of their order: Warner, Wayne, Cathy.
+ * Note that talking to Chaty changes the music, but you cannot proceed to 2F until all three events cleared.
 * Follow Ben.
 
 + Day 4: Conception
@@ -139,27 +143,29 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [South-West Elevator] Examine the elevator panel, twice.
 ++ Step 1: Get Fuse 1
 * [B1 Elevator Hall] Go south.
-* [B1 T Intersection] Go to the north east door, on the right wall.
+* [B1 Bucket & Mop Corridor] Go to the north east door, on the right wall.
 * [Fuse 1 Room] Get {{Fuse 1}}.
-++ Step 2: Get Fuse 2 and Blue Cardkey
-* [B1 T Intersection] Go to the north door.
-* [Save Room with Autopsy Key] Get {{Autopsy Key}} from the desk drawer to the east of the save phone.
-* [B1 T Intersection] Go to the south east door, on the right wall.
+ * Go north-west.
+++ Step 2: Get Autopsy Key
+* [Lockers Corridor] Go north-west.
+* [Blue Keycard Reader Corridor] Go west.
+* [Save Room with Autopsy Key] Get {{Autopsy Key}} from the desk drawer to the right of the save phone.
+++ Step 3: Get Fuse 2 and Blue Cardkey
+* [B1 Bucket & Mop Corridor] Go to the south east door, on the right wall.
 * [Autopsy Room] Go to the north east door.
 * [Hazmat & Fuse 2 Room] Get the {{Blue Cardkey}} from the red body on the west.
- * Get the {{Fuse 2}} from the glowing thing on the first aid box on the north east.
-++ Step 3: Get Fuse 3
-* [B1 T Intersection] Go to the north east corridor, all the way until blue panel.
-* [Blue Keycard Corridor] Examine the blue panel.
-* [Fusebox room] Go to door on the right wall.
-* [Glass Door & Fuse 3 Room] Get the {{Fuse 3}} on south east end of this room.
-++ Step 4: Fix the Fusebox
+ * Get the {{Fuse 2}} from the shiny dot on top of the first aid box on the north-east corner of the room.
+++ Step 4: Get Fuse 3
+* [Blue Keycard Reader Corridor] Examine the blue panel.
+* [Fusebox room] Go to door on the east wall.
+* [Glass Door & Fuse 3 Room] Get the {{Fuse 3}} from the shiny dot thing on the south-east end of this room.
+++ Step 5: Fix the Fusebox
 * [Fusebox Room] Examine the fusebox.
  * Examine the right panel 3 times.
  * Examine the left lever, repair wires, then power on.
  * Go east.
 * [B1 Elevator Hall] Examine the elevator button, to the right of the east elevator.
-++ Step 5: Activate the Valve and Reach 13F
+++ Step 6: Activate the Valve and Reach 13F
 * [1F Elevator Hall] Follow the girl.
 * [Ward 1] Talk to the nurse.
  * Go east.
@@ -170,7 +176,8 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [1F Elevator Hall] Go to 13th Floor.
 * [13F Elevator Hall] Go to south west door.
 * [Push Something Room] Examine the arrow on the west side of the room.
- * Examine the stove where the arrow points at, from the side that the arrow points. Yes, it is that specific to move the stove away.
+ * Examine the stove where the arrow points at, from the side that the arrow points.
+  * You need to examine the arrow first and only thern you can move the stove if examined fro the direction. Yes, it is that specific to move the stove away.
  * Examine the red button.
  * Go through the north door.
 * [Kennels] Go north.
@@ -180,15 +187,17 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
  * Get {{Elevator Key}} after examining both shiny dots.
  * Save the game.
  * Examine the elevator button.
-* [Rooftops] Go to the south west corner after the battle.
+* [Rooftops] Go to the south-west corner after the battle.
 
 ++ N.Y.P.D. #17
-* Go to Chief's Office.
+* Go to Chief's Office
+* Talk to Warner
 
 + Day 5: Evolution
 * Go to Chinatown.
 
 ++ Chinatown
+* Go north, follow the path.
 * Talk to Maeda.
 
 ++ Sewers
@@ -199,7 +208,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [Grand Sewer Hub] Climb the ladder.
 +++ Step 2: Go to Control Room
 * [Grand Sewer Upper Floor] Go south-east.
-* [Large Tank Room] Go north-east, climb the stairs.
+* [Large Tank Room] Go north-east, climb the stairs, follow the path.
 * [Control Room] Examine the control panel. Do this in the following order:
  * Turn On Master Power.
  * Activate Pump 1.
@@ -224,7 +233,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * On EX Game, the Chrysler Building becomes accessible on Day 2. However, consider returning on Day 5 after defeating the T-Rex and reaching a higher level before attempting its upper floors.
 
 ++ (Optional) Warehouse
-* Obtain {{Warehouse Key}}, that's it.
+* Get {{Warehouse Key}} from the shiny dot near the barrels on the soth corner of the room.
 [[image warehouse.avif | Warehouse Map]]
 
 ++ Museum
@@ -274,7 +283,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * [1F Main Hall] Go to 3F using the elevator.
  * (Optional) This would be the best time to finish Chrysler Building on EX Game.
 * [3F Main Hall] Go north and follow the hallway until you reach a stairwell.
-* [3F-2F Stairway] Go south to [Triceratops Exhibit].
+* [3F-2F Red Button Stairway] Go south to [Triceratops Exhibit].
 * [Triceratops Exhibit] Go south.
 * [Destination] Climbing the stairs and going through the door is a [Point of no Return], you will not be able to finish Warehouse of Chrysler Building after.
 
