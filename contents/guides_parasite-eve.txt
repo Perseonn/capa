@@ -133,7 +133,7 @@ If you enjoy Parasite Eve's gameplay, check out Parasite Mutant on Steam. As of 
 * Go to Criminal ID Lab on 3F.
 
 ++ Hospital
-[[image hospital-map.avif | Hospital Map and Quick Walk]]
+[[image hospital.avif | Hospital Map and Quick Walk]]
 * [Save Room Reception] Go west.
 * [1F Elevator Hall] Examine the elevator button.
 * [South-West Elevator] Examine the elevator panel, twice.
