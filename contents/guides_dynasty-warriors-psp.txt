@@ -3,7 +3,7 @@
 @updated: 2025-03-15
 @wip
 
-If you meant to look for [[link /guides/dynasty-warriors | Dynasty Warriors]]] the fighting game this is the wrong guide. Dynasty Warriors (PSP) is KOEI's first game that was made for the Playstation Portable, unlike [[link /guides/dynasty-warriors-4 | Dynasty Warriors 4]] which most of the assets are pulled from you go through a grid based map in attempts to eventually make it to the enemy main camp and take it over. Battles always start you at Lv.1 with 4 basic attacks, as you increase in level your moveset will upgrade at Lv.4 and again at Lv.7 which also has an updated weapon design for the next area you go into after reaching Lv.7, at Lv.10 your Musou Attack will always be a True Musou regardless how much health you have. There is quite a bit to cover, but it should be nice and neat with little clutter for the information you may want.
+If you meant to look for [[link /guides/dynasty-warriors | Dynasty Warriors]] the fighting game this is the wrong guide. Dynasty Warriors (PSP) is KOEI's first game that was made for the Playstation Portable, unlike [[link /guides/dynasty-warriors-4 | Dynasty Warriors 4]] which most of the assets are pulled from you go through a grid based map in attempts to eventually make it to the enemy main camp and take it over. Battles always start you at Lv.1 with 4 basic attacks, as you increase in level your moveset will upgrade at Lv.4 and again at Lv.7 which also has an updated weapon design for the next area you go into after reaching Lv.7, at Lv.10 your Musou Attack will always be a True Musou regardless how much health you have. There is quite a bit to cover, but it should be nice and neat with little clutter for the information you may want.
 
 + Playable Officers
 This will list how to unlock the 42 playable officers and their base stats. For their capped stats it is their base stat doubled except for Control which is a static value.
@@ -73,7 +73,7 @@ The Others Kingdom have their own set of stages to go through based on which cha
 ++ Maps
 This will show the maps for each side for each battle, the screenshot will show the Supply time for Chaos difficulty while the rest will be listed above the maps.
 + Deployable Officers
-There are in total 200 officers you can choose to bring with you along the battlefield, for a list of all the officers refer to [[[https://1drv.ms/x/s!AsI63GpqhuzqibUZ4DxB4mcnxbL2gQ | this Excel sheet]]]. They are listed in order of
+There are in total 200 officers you can choose to bring with you along the battlefield, for a list of all the officers refer to [[https://1drv.ms/x/s!AsI63GpqhuzqibUZ4DxB4mcnxbL2gQ | this Excel sheet]]. They are listed in order of
 * The playable 42 officers in index order (2-43)
 * The regular generics by level in alphabetical order (44-178)
 * The special 4 generic ladies (179-182)
@@ -91,9 +91,9 @@ If your birthplace or weapon type match with the Deployable Officer their level 
 ++ Ability
 These are effects that activate as you're traversing the grids on the map.
 ||~ Name ||~ Effect ||
-|| Ferryman || No morale loss when traversing rivers (Blue lines). ||
-|| Ranger || No morale or life loss when traversing mountains (Red lines with Yellow arrows outside). ||
-|| Antidote || No life loss when traversing swamps. ||
+|| Ferryman || No Morale loss when traversing rivers (Blue lines). ||
+|| Ranger || No Morale or Life loss when traversing mountains (Red lines with Yellow arrows outside). ||
+|| Antidote || No Life loss when traversing swamps. ||
 || Sunny Boy/Lady || Reduce the chance of rain. ||
 || Ordinance || More supplies taken from supply depots. ||
 || Steward || No supplies will be used to heal in bases or supply depots. ||
