@@ -86,7 +86,7 @@ Stats
 
 ++ Kunoichi
 **Unlock:** Clear Yukimura Sanada & Shingen Takeda's Story Modes.
-**Titles:** Ueda Ninja, Elite Ninja, , Moon Goddess
+**Titles:** Ueda Ninja, Elite Ninja, Elusive Minx, , Moon Goddess
 Stats
 ||~ Life ||~ Musou ||~ Attack ||~ Defense ||~ Ranged ATK ||~ Ranged DEF ||~ Horse ATK ||~ Horse DEF ||~ Speed ||~ Jump ||~ Agility ||
 || 125/240 || 140/260 || 44/148 || 48/174 || 60/190 || 64/188 || 52/150 || 64/188 || 130/200 || 180/200 || 170/200 ||
@@ -114,7 +114,7 @@ Stats
 
 ++ Noh
 **Unlock:** Clear Ranmaru Mori's Story Mode.
-**Titles:** Viper's Daughter, Siren of Mino, , Demon's Wife
+**Titles:** Viper's Daughter, Siren of Mino, Nobunaga's Bride, , Demon's Wife
 Stats
 ||~ Life ||~ Musou ||~ Attack ||~ Defense ||~ Ranged ATK ||~ Ranged DEF ||~ Horse ATK ||~ Horse DEF ||~ Speed ||~ Jump ||~ Agility ||
 || 155/275 || 165/290 || 50/166 || 54/188 || 64/178 || 68/198 || 56/170 || 68/198 || 100/180 || 130/170 || 120/170 ||
