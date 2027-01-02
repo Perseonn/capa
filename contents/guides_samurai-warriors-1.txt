@@ -328,14 +328,15 @@ Okuni
 
 ++ Kunoichi
 +++ 1. The Battle of Kawanakajima (Field)
+# **Pincer** - Launch a sneak attack on the enemy main camp! [Fails if 6 minutes pass, you go to Hachimanbara or Yukimura is defeated.]
+# ** -
+# **Kunoichi's Flight** - Use the ninja path to get to the main camp! [Happens after **Pincer** succeeds.]
+# **Kenshin** - Eliminate Kenshin Uesugi! [Happens after **Save Yukimura** succeeds.]
+# ** -
+# **Save Yukumira** - Escort Yukimura down Mt. Saijyo! [Happens after **Kunoichi's Flight** or **** succeeds, fails if you take too long.]
 # ** -
 # ** -
-# ** -
-# ** -
-# ** -
-# ** -
-# ** -
-# ** -
++++ 2. The Battle of Mikatagahara (Field)
 Magoichi Saika
 
 Shingen Takeda
