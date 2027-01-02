@@ -330,7 +330,7 @@ Okuni
 +++ 1. The Battle of Kawanakajima (Field)
 # **Pincer** - Launch a sneak attack on the enemy main camp! [Fails if 6 minutes pass, you go to Hachimanbara or Yukimura is defeated.]
 # **Defend Kaizu** - Defend Kaizu Castle! [Happens after **Pincer** fails.]
-# **Kunoichi's Flight** - Use the ninja path to get to the main camp! [Happens after **Pincer** succeeds, fails if the enemy reach Shingen before you or you descend Mt. Saijyo with Yukimura (this one doesn't unlock ****).]
+# **Kunoichi's Flight** - Use the ninja path to get to the main camp! [Happens after **Pincer** succeeds, fails if the enemy reach Shingen before you or you descend Mt. Saijyo with Yukimura (this one doesn't unlock **Peril**).]
 # **Kenshin** - Eliminate Kenshin Uesugi! [Happens after **Save Yukimura** succeeds.]
 # **Sword and Fan** - Proceed to the allied main camp at once! [Happens after **Defend Kaizu** succeeds with Yukimura alive.]
 # **Save Yukimura** - Escort Yukimura down Mt. Saijyo! [Happens after **Kunoichi's Flight** or **Sword and Fan** succeeds, fails if you take too long or Yukimura gets defeated.]
